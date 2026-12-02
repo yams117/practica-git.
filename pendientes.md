@@ -1,3 +1,1 @@
-
-# Lista de pendientes (versión A)
-
+Titulo conflicto
